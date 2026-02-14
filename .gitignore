@@ -1,0 +1,37 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+dist/
+build/
+
+# Virtual Environment
+venv/
+env/
+ENV/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+*.log
+
+# Project specific
+*.txt
+
+# Keep sample outputs but ignore user data
+outputs/*.json
+outputs/*.xlsx
+
+# But keep example outputs
+!outputs/example_*.json
+!outputs/example_*.xlsx
